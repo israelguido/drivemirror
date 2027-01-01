@@ -9,7 +9,7 @@ description = "Mirror a local folder to a private rclone remote"
 directories = "6"
 gtk = { package = "gtk4", version = "0.10" }
 gtk4-layer-shell = "0.7"
-ksni = { version = "0.3", features = ["blocking"] }
+ksni = { version = "0.4", features = ["blocking"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 toml = "0.9"
